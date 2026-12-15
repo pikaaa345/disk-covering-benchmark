@@ -1,0 +1,10 @@
+{
+  "schema": "diskcover-public-scoring-time-v1",
+  "record_id": "n13-sol-20261001",
+  "score": 0,
+  "deadline_seconds": 43200,
+  "elapsed_seconds": 43200,
+  "status": "failed_12h",
+  "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n13-sol-20261001.zh.html?lang=zh",
+  "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n13-sol-20261001.html?lang=en"
+}

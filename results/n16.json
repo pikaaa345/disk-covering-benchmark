@@ -1,0 +1,18 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 16,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n16-algorithm-run-20261001",
+      "test_date_utc": "2026-10-01",
+      "score": 892,
+      "elapsed_seconds": 178.99038192000012,
+      "status": "program",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n16-algorithm-run-20261001.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n16-algorithm-run-20261001.html?lang=en",
+      "kind": "algorithm",
+      "algorithm": "DGC v62-F · MinPoly v13"
+    }
+  ]
+}

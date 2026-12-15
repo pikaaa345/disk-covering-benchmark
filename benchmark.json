@@ -1,0 +1,1016 @@
+{
+  "schema": "diskcover-benchmark-intake-v1",
+  "title": "Disk Covering Benchmark",
+  "language": "en",
+  "stage": "intro_and_self_test",
+  "repository": "https://github.com/pikaaa345/disk-covering-benchmark",
+  "human_entrypoint": "README.md",
+  "agent_entrypoint": "AGENTS.en.md",
+  "protocol": "diskcover-minpoly-v1",
+  "answer_protocol": "docs/answer-protocol.en.txt",
+  "fingerprint_script": "tools/diskcover_answer.py",
+  "score_script": "tools/score.py",
+  "self_check": "tools/check_tools.py",
+  "report_prompt": "prompts/research-work-report.en.txt",
+  "public_submissions_open": false,
+  "scoring_contract_frozen": false,
+  "tasks": [
+    {
+      "n": 11,
+      "prompt": "tasks/n11.en.md",
+      "reference_sha256": "835618182f47e61482895149e99df7c6d3af52b1570816a6f01f4c5d2c831d44",
+      "reference_status": "published",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n11.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n11.md",
+        "en": "tasks/n11.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n11.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n11.html?lang=en"
+      },
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "historical_records": "results/n11.json",
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 12,
+      "prompt": "tasks/n12.en.md",
+      "historical_records": "results/n12.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n12.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n12.md",
+        "en": "tasks/n12.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n12.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n12.html?lang=en"
+      },
+      "reference_sha256": "35d604a5ea1b1fe5c52c30337743c1a8142b69827023284f9597e1ca9cb8f947",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 13,
+      "prompt": "tasks/n13.en.md",
+      "reference_sha256": "155d9fbf1d4519755824e8c64a2a036f2890b95ddc04b3977a59c610598ed7c7",
+      "reference_status": "source_review_pending",
+      "historical_records": "results/n13.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n13.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n13.md",
+        "en": "tasks/n13.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n13.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n13.html?lang=en"
+      },
+      "reference_note": "Reference fingerprint derived from the November 26, 2026 submission for self-checking under diskcover-minpoly-v1. Independent review of the proof is pending.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹取自 2026-11-26 测试提交，供按 diskcover-minpoly-v1 协议自行核对。数学证明待项目独立复核。",
+        "en": "Reference fingerprint derived from the November 26, 2026 submission for self-checking under diskcover-minpoly-v1. Independent review of the proof is pending."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 14,
+      "prompt": "tasks/n14.en.md",
+      "historical_records": "results/n14.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n14.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n14.md",
+        "en": "tasks/n14.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n14.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n14.html?lang=en"
+      },
+      "reference_sha256": "f880691b49037d01702a2850c2caf09864193649b08323795a68c495bfa38b63",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 15,
+      "prompt": "tasks/n15.en.md",
+      "reference_sha256": "27d58d1f801408165315e66d2d9fcc823b76aa5531581432c84c31dbbe163335",
+      "reference_status": "published",
+      "historical_records": "results/n15.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n15.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n15.md",
+        "en": "tasks/n15.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n15.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n15.html?lang=en"
+      },
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 16,
+      "prompt": "tasks/n16.en.md",
+      "historical_records": "results/n16.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n16.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n16.md",
+        "en": "tasks/n16.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n16.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n16.html?lang=en"
+      },
+      "reference_sha256": "09c2f624ea43b59f78cd405155c969ad5a3ba05e934386c3670a25cc73e3dd3e",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 17,
+      "prompt": "tasks/n17.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": "results/n17.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n17.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n17.md",
+        "en": "tasks/n17.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n17.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n17.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 18,
+      "prompt": "tasks/n18.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n18.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n18.md",
+        "en": "tasks/n18.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n18.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n18.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 19,
+      "prompt": "tasks/n19.en.md",
+      "historical_records": "results/n19.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n19.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n19.md",
+        "en": "tasks/n19.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n19.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n19.html?lang=en"
+      },
+      "reference_sha256": "7ead184fdc6f594d545b571276c44c23a261d93d22f69d78e799f69d6b684e7a",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 20,
+      "prompt": "tasks/n20.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n20.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n20.md",
+        "en": "tasks/n20.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n20.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n20.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 21,
+      "prompt": "tasks/n21.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n21.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n21.md",
+        "en": "tasks/n21.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n21.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n21.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 22,
+      "prompt": "tasks/n22.en.md",
+      "historical_records": "results/n22.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n22.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n22.md",
+        "en": "tasks/n22.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n22.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n22.html?lang=en"
+      },
+      "reference_sha256": "b50156a62469fc3acf589550f64b0a9a672bfa73c38d3d9ab60fb3922c88205d",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 23,
+      "prompt": "tasks/n23.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n23.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n23.md",
+        "en": "tasks/n23.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n23.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n23.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 24,
+      "prompt": "tasks/n24.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n24.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n24.md",
+        "en": "tasks/n24.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n24.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n24.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 25,
+      "prompt": "tasks/n25.en.md",
+      "historical_records": "results/n25.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n25.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n25.md",
+        "en": "tasks/n25.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n25.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n25.html?lang=en"
+      },
+      "reference_sha256": "2cf89430e0f746fabd1f84298f3449cb9f755a8c3d41a198b2881dd042d06e12",
+      "reference_status": "published",
+      "reference_note": "The n=25 global optimality proof was accepted by local project mathematical review on 2026-09-26. This fingerprint compares optimal-radius answer data; it does not verify a submitter’s coverage or global lower-bound proof.",
+      "localized_reference_notes": {
+        "zh-CN": "n=25 全局最优性证明已于 2026-09-26 获项目本地数学复核接受。此指纹核对最优半径的答案数据，不验证提交者的覆盖或全局下界证明。",
+        "en": "The n=25 global optimality proof was accepted by local project mathematical review on 2026-09-26. This fingerprint compares optimal-radius answer data; it does not verify a submitter’s coverage or global lower-bound proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 26,
+      "prompt": "tasks/n26.en.md",
+      "historical_records": "results/n26.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n26.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n26.md",
+        "en": "tasks/n26.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n26.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n26.html?lang=en"
+      },
+      "reference_sha256": "668e35b36865e692e27ee2377a1dd970d0836c06821140867e4e0962e7b9108e",
+      "reference_status": "source_review_pending",
+      "reference_note": "The global optimality proofs for n=25 and n=26 were accepted by the project’s local mathematical review on 2026-09-26. Independent review of the n=26 minimal-polynomial source remains pending; this is separate from global optimality. Fingerprint matching compares answer data and does not verify a submitted proof.",
+      "localized_reference_notes": {
+        "zh-CN": "n=25、26 的全局最优性证明已于 2026-09-26 获项目本地数学复核接受。n=26 最小多项式来源的独立复核仍待完成；这与全局最优性是不同事项。指纹匹配仅核对答案数据，不验证提交者的证明。",
+        "en": "The global optimality proofs for n=25 and n=26 were accepted by the project’s local mathematical review on 2026-09-26. Independent review of the n=26 minimal-polynomial source remains pending; this is separate from global optimality. Fingerprint matching compares answer data and does not verify a submitted proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 27,
+      "prompt": "tasks/n27.en.md",
+      "historical_records": "results/n27.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n27.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n27.md",
+        "en": "tasks/n27.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n27.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n27.html?lang=en"
+      },
+      "reference_sha256": "c31dce1e3cac5f00d12105435f9f7c61a0456844a01867efbc69011f90473b55",
+      "reference_status": "published",
+      "reference_note": "Reference fingerprint published; a match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "参考指纹已发布；指纹匹配不等于证明通过。",
+        "en": "Reference fingerprint published; a match does not verify a proof."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 28,
+      "prompt": "tasks/n28.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n28.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n28.md",
+        "en": "tasks/n28.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n28.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n28.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 29,
+      "prompt": "tasks/n29.en.md",
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n29.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n29.md",
+        "en": "tasks/n29.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n29.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n29.html?lang=en"
+      },
+      "reference_note": "Reference answer unknown; no reference fingerprint has been published.",
+      "localized_reference_notes": {
+        "zh-CN": "标准答案未知；尚未发布参考指纹。",
+        "en": "Reference answer unknown; no reference fingerprint has been published."
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 30,
+      "reference_sha256": "87572262548b511649e1fb231ee1c6253db9d009b611652a19a0bdbd2f96dbd2",
+      "reference_status": "published",
+      "reference_note": "The radius minimal-polynomial result and reference fingerprint are published. The polynomial, source-root binding and root isolation passed independent verification; global optimality was not re-proved in this run. A fingerprint match does not verify a proof.",
+      "localized_reference_notes": {
+        "zh-CN": "半径最小多项式结果及参考指纹已发布。最小多项式、来源选根与根隔离已通过独立核验；本轮未重新证明全局最优性。指纹匹配不等于证明通过。",
+        "en": "The radius minimal-polynomial result and reference fingerprint are published. The polynomial, source-root binding and root isolation passed independent verification; global optimality was not re-proved in this run. A fingerprint match does not verify a proof."
+      },
+      "prompt": "tasks/n30.en.md",
+      "historical_records": "results/n30.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n30.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n30.md",
+        "en": "tasks/n30.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n30.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n30.html?lang=en"
+      },
+      "time_limit_seconds": "43200",
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 31,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n31.en.md",
+      "historical_records": "results/n31.json",
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n31.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n31.md",
+        "en": "tasks/n31.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n31.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n31.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 32,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n32.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n32.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n32.md",
+        "en": "tasks/n32.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n32.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n32.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 33,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n33.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n33.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n33.md",
+        "en": "tasks/n33.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n33.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n33.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 34,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n34.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n34.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n34.md",
+        "en": "tasks/n34.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n34.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n34.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 35,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n35.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n35.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n35.md",
+        "en": "tasks/n35.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n35.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n35.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 36,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n36.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n36.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n36.md",
+        "en": "tasks/n36.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n36.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n36.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 37,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n37.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n37.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n37.md",
+        "en": "tasks/n37.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n37.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n37.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 38,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n38.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n38.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n38.md",
+        "en": "tasks/n38.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n38.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n38.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 39,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n39.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n39.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n39.md",
+        "en": "tasks/n39.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n39.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n39.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 40,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n40.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n40.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n40.md",
+        "en": "tasks/n40.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n40.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n40.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 41,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n41.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n41.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n41.md",
+        "en": "tasks/n41.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n41.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n41.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 42,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n42.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n42.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n42.md",
+        "en": "tasks/n42.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n42.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n42.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 43,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n43.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n43.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n43.md",
+        "en": "tasks/n43.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n43.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n43.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 44,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n44.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n44.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n44.md",
+        "en": "tasks/n44.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n44.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n44.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 45,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n45.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n45.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n45.md",
+        "en": "tasks/n45.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n45.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n45.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 46,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n46.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n46.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n46.md",
+        "en": "tasks/n46.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n46.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n46.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 47,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n47.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n47.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n47.md",
+        "en": "tasks/n47.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n47.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n47.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 48,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n48.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n48.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n48.md",
+        "en": "tasks/n48.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n48.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n48.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 49,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n49.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n49.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n49.md",
+        "en": "tasks/n49.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n49.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n49.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    },
+    {
+      "n": 50,
+      "reference_sha256": null,
+      "reference_status": "not_published",
+      "reference_note": "No reference fingerprint has been registered.",
+      "localized_reference_notes": {
+        "zh-CN": "尚未登记参考指纹。",
+        "en": "No reference fingerprint has been registered."
+      },
+      "prompt": "tasks/n50.en.md",
+      "historical_records": null,
+      "page_url": "https://pikaaa345.github.io/disk-covering-benchmark/n50.html?lang=en",
+      "localized_prompts": {
+        "zh-CN": "tasks/n50.md",
+        "en": "tasks/n50.en.md"
+      },
+      "localized_pages": {
+        "zh-CN": "https://pikaaa345.github.io/disk-covering-benchmark/n50.zh.html?lang=zh",
+        "en": "https://pikaaa345.github.io/disk-covering-benchmark/n50.html?lang=en"
+      },
+      "time_limit_seconds": null,
+      "deadline_inclusive": true,
+      "deadline_policy": "score_stages_completed_by_deadline"
+    }
+  ],
+  "proof_validation_performed_by_fingerprint_script": false,
+  "root_isolation_included_in_v1_hash": false,
+  "website_url": "https://pikaaa345.github.io/disk-covering-benchmark/",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "localized_entrypoints": {
+    "zh-CN": {
+      "readme": "README.zh.md",
+      "agent": "AGENTS.md",
+      "catalog": "https://pikaaa345.github.io/disk-covering-benchmark/index.zh.html?lang=zh",
+      "protocol": "docs/answer-protocol.txt",
+      "report_prompt": "prompts/research-work-report.txt"
+    },
+    "en": {
+      "readme": "README.md",
+      "agent": "AGENTS.en.md",
+      "catalog": "https://pikaaa345.github.io/disk-covering-benchmark/index.html?lang=en",
+      "protocol": "docs/answer-protocol.en.txt",
+      "report_prompt": "prompts/research-work-report.en.txt"
+    }
+  },
+  "default_language": "en",
+  "time_limit_policy": {
+    "applies_to_n_max": 30,
+    "time_limit_seconds": "43200",
+    "frozen": true,
+    "deadline_inclusive": true,
+    "not_tested_score": null,
+    "completion_required": "score_stages_completed_by_deadline",
+    "n_above_30": "per_run"
+  },
+  "scoring_version": "diskcover-speed-20261214.2",
+  "score_formula": "ROUND_HALF_UP(250*g*(1+1/(1+Q/0.97^w)))",
+  "score_rounding": "decimal_ROUND_HALF_UP_integer",
+  "model_scoring_rule": "docs/scoring.en.md"
+}

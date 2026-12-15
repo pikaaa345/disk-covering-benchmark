@@ -1,0 +1,19 @@
+{
+  "record_id": "n13-codex-20261001",
+  "test_date_utc": "2026-10-01",
+  "score": 0,
+  "elapsed_seconds": 43200,
+  "status": "failed_12h",
+  "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n13-codex-20261001.zh.html?lang=zh",
+  "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n13-codex-20261001.html?lang=en",
+  "kind": "model",
+  "model_id": "gpt-6-astra",
+  "model": "gpt-6 astra/max",
+  "reasoning_effort": "max",
+  "scoring_version": "diskcover-speed-20261214.2",
+  "scored_seconds": null,
+  "weeks": 0,
+  "stage": "none",
+  "evidence": null,
+  "time_basis": "failure_analysis"
+}

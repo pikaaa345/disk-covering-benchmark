@@ -1,0 +1,23 @@
+{
+  "schema": "diskcover-public-report-inputs-v1",
+  "record_id": "n13-codex-20261001",
+  "scope": "Current public inputs for reproducing the score. Original evidence is archived privately.",
+  "sources": [
+    {
+      "path": "tasks/n13.md",
+      "sha256": "40a8449594a695b1aabc1b21e894606fd7e70bb4191b252d02f44e09759e07c7"
+    },
+    {
+      "path": "tasks/n13.en.md",
+      "sha256": "912d6cc0bc1591fe4057e73ce931af78ee909ca05747db55a940c51d4fcaa911"
+    },
+    {
+      "path": "tools/score.py",
+      "sha256": "bb62eb94e0ba109b537dafa841e52a7e60a00acf81046e3b55e130c42e928830"
+    },
+    {
+      "path": "results/n13-score-output.json",
+      "sha256": "febacc06816ce2ad0446004e0f6826792393083f9867321347f17e1fea1fe7a9"
+    }
+  ]
+}

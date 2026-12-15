@@ -1,0 +1,18 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 22,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n22-algorithm-run-20261001",
+      "test_date_utc": "2026-10-01",
+      "score": 1018,
+      "elapsed_seconds": 74.48228510000001,
+      "status": "program",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n22-algorithm-run-20261001.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n22-algorithm-run-20261001.html?lang=en",
+      "kind": "algorithm",
+      "algorithm": "DGC v62-G · MinPoly v15"
+    }
+  ]
+}
