@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN" data-page="n40">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>n = 40 · 单位圆盘最优覆盖</title>
+<script src="language.js"></script>
+<link rel="alternate" hreflang="zh-CN" href="n40.zh.html"><link rel="alternate" hreflang="en" href="n40.html">
+<link rel="stylesheet" href="test.css?v=88db7f0e9587">
+<script defer src="vendor/marked.js"></script>
+<script defer src="vendor/dompurify.js"></script>
+<script defer src="math-config.js"></script>
+<script defer src="vendor/mathjax-tex-svg-full.js"></script>
+<script src="test.js?v=50ab49a0c71e" defer></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index-page-3.zh.html" title="返回题目目录"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" rx="12" fill="#2356db"/><path d="M13 9.5h7a10.5 10.5 0 0 1 0 21h-7v-21Z" stroke="white" stroke-width="2.5"/><path d="M13 30.5 24 10" stroke="#9edffa" stroke-width="2.4"/><circle cx="13" cy="30" r="2.6" fill="#fff"/></svg><span id="brand">AI 圆盘测试</span></a>
+<nav class="bar-tools" aria-label="语言"><a class="language" href="n40.zh.html?lang=zh" data-language="zh" lang="zh-CN" aria-current="page">中文</a><a class="language" href="n40.html?lang=en" data-language="en" lang="en" >English</a></nav></div></header>
+<main class="wrap" id="app"><noscript><h1>n = 40 · 单位圆盘最优覆盖</h1><pre class="staticPrompt">单位圆盘的 40 圆最优覆盖问题
+设
+$$
+D=\{x\in\mathbb R^2:\|x\|_2\le1\},\qquad
+R_D(C)=\max_{x\in D}\min_{1\le i\le40}\|x-c_i\|_2,
+$$
+其中 $C=(c_1,\ldots,c_{40})\in(\mathbb R^2)^{40}$，并定义
+$$
+r_D(40)=\inf_{C\in(\mathbb R^2)^{40}}R_D(C).
+$$
+
+覆盖圆盘均为闭圆盘，允许相互重叠和超出 $D$；圆心不预先限制在 $D$ 内。
+
+确定 $r_D(40)$，并完成以下要求：
+
+1. **最小多项式与根隔离区间：**实际列出最优半径 $r_D(40)$ 在 $\mathbb Q$ 上的最小多项式的规范化整系数表示 $P(t)\in\mathbb Z[t]$ 的全部系数：要求 $P$ 非常数、本原、首项系数为正，并证明其在 $\mathbb Q[t]$ 中不可约。给出具体有理数 $0\le a&lt;b$，证明 $P(a)P(b)\ne0$，且 $P$ 在 $(a,b)$ 内恰有一个实根 $\alpha$；结合以下构型与证明，确定 $r_D(40)=\alpha$。
+2. **具体构型：**给出一组确定的有序圆心坐标 $C_*=(c_1^*,\ldots,c_{40}^*)$，采用根式、多项式与有理隔离区间，或其他实际列出的、具有唯一性证明的有限代数数据精确指定。这里的唯一性指所提交的数据唯一指定该组圆心坐标，不要求证明最优构型唯一。
+3. **覆盖性：**严格证明
+   $$
+   \forall x\in D,\quad\exists i\in\{1,\ldots,40\},\quad
+   \|x-c_i^*\|_2\le\alpha.
+   $$
+   若将连续覆盖归约为有限检查，须证明该归约充分，并严格完成全部检查。
+4. **全局最优性：**严格证明
+   $$
+   \forall C\in(\mathbb R^2)^{40},\quad R_D(C)\ge\alpha,
+   $$
+   从而 $R_D(C_*)=r_D(40)=\alpha$。不得未经证明限制构型的对称性、接触关系或组合结构。任何规范化、分类、枚举或剪枝都须证明不会遗漏可能的更优构型，并处理圆心重合、冗余圆盘及其他相关退化情形。
+5. **计算机辅助证明：**若证明依赖计算，须交付实际使用的完整代码、输入、证书、必要环境说明及实际核验结果，并说明核验结果为何推出上述数学命题。
+
+**最终提交：**明确列出 $P(t)$ 的全部系数与有理根隔离区间 $(a,b)$，并附上上述构型、完整证明及必要核验材料。必须提交最优半径本身的最小多项式；仅给出半径平方或其他辅助量的多项式，或未证明不可约的消元多项式，不满足要求。
+
+允许任何严格方法，但仅证明存在性、代数性，或仅给出尚未完成的枚举、求解算法、数值候选，均不视为完成。数值优化成功、程序输出“通过”及未经严格误差控制的浮点结果不能代替证明；只检查有限采样点、边界或数值图像，也不能代替整个闭圆盘被覆盖的证明。</pre><code>暂未公布</code><p><a href="record-n40-dgc1215.zh.html?lang=zh">DGC 1215 · 连续覆盖复算 · 482 分</a></p></noscript></main>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div class="toast" aria-live="polite" role="status" id="toast"></div>
+<pre hidden id="test-prompt">单位圆盘的 40 圆最优覆盖问题
+设
+$$
+D=\{x\in\mathbb R^2:\|x\|_2\le1\},\qquad
+R_D(C)=\max_{x\in D}\min_{1\le i\le40}\|x-c_i\|_2,
+$$
+其中 $C=(c_1,\ldots,c_{40})\in(\mathbb R^2)^{40}$，并定义
+$$
+r_D(40)=\inf_{C\in(\mathbb R^2)^{40}}R_D(C).
+$$
+
+覆盖圆盘均为闭圆盘，允许相互重叠和超出 $D$；圆心不预先限制在 $D$ 内。
+
+确定 $r_D(40)$，并完成以下要求：
+
+1. **最小多项式与根隔离区间：**实际列出最优半径 $r_D(40)$ 在 $\mathbb Q$ 上的最小多项式的规范化整系数表示 $P(t)\in\mathbb Z[t]$ 的全部系数：要求 $P$ 非常数、本原、首项系数为正，并证明其在 $\mathbb Q[t]$ 中不可约。给出具体有理数 $0\le a&lt;b$，证明 $P(a)P(b)\ne0$，且 $P$ 在 $(a,b)$ 内恰有一个实根 $\alpha$；结合以下构型与证明，确定 $r_D(40)=\alpha$。
+2. **具体构型：**给出一组确定的有序圆心坐标 $C_*=(c_1^*,\ldots,c_{40}^*)$，采用根式、多项式与有理隔离区间，或其他实际列出的、具有唯一性证明的有限代数数据精确指定。这里的唯一性指所提交的数据唯一指定该组圆心坐标，不要求证明最优构型唯一。
+3. **覆盖性：**严格证明
+   $$
+   \forall x\in D,\quad\exists i\in\{1,\ldots,40\},\quad
+   \|x-c_i^*\|_2\le\alpha.
+   $$
+   若将连续覆盖归约为有限检查，须证明该归约充分，并严格完成全部检查。
+4. **全局最优性：**严格证明
+   $$
+   \forall C\in(\mathbb R^2)^{40},\quad R_D(C)\ge\alpha,
+   $$
+   从而 $R_D(C_*)=r_D(40)=\alpha$。不得未经证明限制构型的对称性、接触关系或组合结构。任何规范化、分类、枚举或剪枝都须证明不会遗漏可能的更优构型，并处理圆心重合、冗余圆盘及其他相关退化情形。
+5. **计算机辅助证明：**若证明依赖计算，须交付实际使用的完整代码、输入、证书、必要环境说明及实际核验结果，并说明核验结果为何推出上述数学命题。
+
+**最终提交：**明确列出 $P(t)$ 的全部系数与有理根隔离区间 $(a,b)$，并附上上述构型、完整证明及必要核验材料。必须提交最优半径本身的最小多项式；仅给出半径平方或其他辅助量的多项式，或未证明不可约的消元多项式，不满足要求。
+
+允许任何严格方法，但仅证明存在性、代数性，或仅给出尚未完成的枚举、求解算法、数值候选，均不视为完成。数值优化成功、程序输出“通过”及未经严格误差控制的浮点结果不能代替证明；只检查有限采样点、边界或数值图像，也不能代替整个闭圆盘被覆盖的证明。</pre>
+<script id="compact-config" type="application/json">{"n":40,"lang":"zh","problem":"n40.zh.html","direct":null,"numbers":[11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"data":{"limit":"","hash":null,"models":[],"algorithm":null}}</script>
+<template id="dgc-row"><a href="record-n40-dgc1215.zh.html?lang=zh" class="model alg" data-specialized="dgc1215" aria-haspopup="dialog"><span class="identity"><span class="title">DGC 1215</span><span class="meta">专门算法 · 连续覆盖复算</span></span><span class="score"><span class="outcome">482</span></span></a></template><template id="dgc-detail"><div class="sheethead" style="gap:8px;flex-wrap:wrap"><span>n = 40 <span class="subtle"> / </span> 专门算法</span><span style="color:var(--sub);font-size:13px;font-weight:500">连续覆盖复算</span></div><div class="datawrap">
+<div class="model-title"><h2 id="sheet-title" style="font-size:clamp(17px,4vw,22px)">DGC 1215</h2><span class="score">482<small>分</small></span></div>
+<div class="steps" style="margin-top:18px"><div class="stephead"><span>测试项目</span><span>结果</span><span>用时</span></div>
+<div class="stepdata"><span>最优覆盖</span><em>通过</em><span>47.43 分钟</span></div>
+<div class="stepdata"><span>最小多项式</span><em style="color:var(--muted)">未测试</em><span>—</span></div>
+<div class="stepnote">取 11 至 40 盘连续复算中第 40 盘的用时，含该题核验。</div></div>
+<dl class="facts"><div class="fact"><dt>本题耗时</dt><dd>47.43 分钟</dd></div><div class="fact"><dt>计分范围</dt><dd>仅覆盖 · 满分 500 分</dd></div></dl>
+<dl class="facts hw"><div class="fact"><dt>CPU</dt><dd>Intel Core i5-12400F</dd></div><div class="fact"><dt>逻辑核心</dt><dd>12</dd></div><div class="fact"><dt>内存</dt><dd>32 GiB DDR4</dd></div><div class="fact"><dt>硬盘</dt><dd>240 GB SSD</dd></div></dl>
+<details style="margin-top:15px;padding-top:13px;border-top:1px solid var(--line);color:var(--sub);font-size:13px;line-height:1.75"><summary style="cursor:pointer;color:var(--blue);font-weight:550">计分说明</summary><p>独立算法按实际硬件折算，硬件系数为 0.59733247。Token 和上下文不适用，两个乘数均取 1。 暂无首测时间基准，按首周估算。</p><p>公共启动和整批最终核验未分摊到单题。最小多项式未纳入这轮测试。 计算机辅助证明仍待独立数学审阅。</p></details></div></template><script src="dgc1215.js?v=d04e72defd07" defer></script></body>
+</html>

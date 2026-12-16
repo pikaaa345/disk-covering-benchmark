@@ -1,0 +1,45 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 25,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n25-astra-20261002",
+      "test_date_utc": "2026-10-02",
+      "score": 0,
+      "elapsed_seconds": 43200,
+      "status": "failed_12h",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n25-astra-20261002.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n25-astra-20261002.html?lang=en",
+      "kind": "model",
+      "model_id": "gpt-6-astra",
+      "model": "gpt-6 astra/max",
+      "reasoning_effort": "max",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": null,
+      "weeks": 0,
+      "stage": "none",
+      "evidence": null,
+      "time_basis": "failure_analysis"
+    },
+    {
+      "record_id": "n25-sol-20261002",
+      "test_date_utc": "2026-10-02",
+      "score": 757,
+      "elapsed_seconds": 17539,
+      "status": "accepted_completion",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n25-sol-20261002.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n25-sol-20261002.html?lang=en",
+      "kind": "model",
+      "model_id": "gpt-6.1-sol",
+      "model": "gpt-6.1 sol/max",
+      "reasoning_effort": "max",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": "17539",
+      "weeks": 0,
+      "stage": "full",
+      "evidence": "accepted",
+      "time_basis": "completion"
+    }
+  ]
+}

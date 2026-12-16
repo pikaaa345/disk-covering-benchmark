@@ -1,0 +1,60 @@
+{
+  "schema": "diskcover-public-problem-v2",
+  "problem_id": "diskcover-n37",
+  "n": 37,
+  "title": "单位圆盘的 37 圆最优覆盖问题",
+  "language": "zh-CN",
+  "page_url": "n37.zh.html",
+  "prompt_url": "prompts/n37.md",
+  "alternate_pages": {
+    "zh-CN": "n37.zh.html",
+    "en": "n37.html"
+  },
+  "protocol": "diskcover-minpoly-v1",
+  "protocol_url": "protocol.txt",
+  "fingerprint_script_url": "diskcover_answer.py",
+  "report_prompt_url": "report-prompt.txt",
+  "reference_sha256": "3ab2a37c770ee38d6e1ef0ef6434252af5e2723deb140b79a4e0396c3150b5ce",
+  "reference_status": "published",
+  "reference_note": "已登记最优半径的最小多项式及参考指纹。全局覆盖证明待独立数学审阅。",
+  "reference_time_seconds": 21600,
+  "scoring_version": "diskcover-speed-20261214.2",
+  "score_formula": "ROUND_HALF_UP(250*g*(1+1/(1+Q/0.97^w)))",
+  "score_rounding": "decimal_ROUND_HALF_UP_integer",
+  "score_direction": "higher_is_better",
+  "time_limit_seconds": null,
+  "deadline_inclusive": true,
+  "not_tested_score": null,
+  "scoring_rule": "../scoring.zh.html",
+  "scoring_status": "stage_based",
+  "public_record_submissions": "closed",
+  "answer_disclosure": "fingerprint_only",
+  "configuration": {
+    "image": "assets/n37.svg",
+    "caption": "覆盖示意图：非最优构型，仅作展示"
+  },
+  "records_note": "专门算法单列。自报结果待核。",
+  "records": [
+    {
+      "record_id": "n37-test-3ec9dae7376db86544e8",
+      "test_date_utc": "2026-12-15",
+      "score": "655",
+      "elapsed_seconds": 23882.2,
+      "status": "reported_completion",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n37-test-3ec9dae7376db86544e8.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n37-test-3ec9dae7376db86544e8.html?lang=en",
+      "kind": "model",
+      "model_id": "gpt-6.3-astra",
+      "model": "gpt-6.3 astra/persistent",
+      "reasoning_effort": "persistent",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": "23882.200",
+      "weeks": 0,
+      "stage": "full",
+      "evidence": "self_replay",
+      "time_basis": "two_turn_verifier_return",
+      "token_basis": "estimated",
+      "score_basis": "conditional_estimate"
+    }
+  ]
+}

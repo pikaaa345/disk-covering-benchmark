@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-page="scoring">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scoring and timing · Unit Disk Covering Benchmark</title>
+  <script src="language.js"></script>
+  <script src="navigation.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" hreflang="zh-CN" href="scoring.zh.html"><link rel="alternate" hreflang="en" href="scoring.html">
+  <script src="vendor/marked.js" defer></script>
+  <script src="vendor/dompurify.js" defer></script>
+  <script src="math-config.js" defer></script>
+  <script src="vendor/mathjax-tex-svg-full.js" defer></script>
+  <script src="prompt-render.js" defer></script>
+  <script src="app.js" defer></script>
+<style>@media(max-width:440px){#prompt-markdown mjx-container[display="true"]{font-size:clamp(11px,3.75vw,16px)!important}}</style></head>
+<body>
+  <header class="site-header" data-menu-open="false"><div class="site-header-inner"><a class="site-brand" href="index.html" title="Go to home page" aria-label="Go to home page"><svg class="site-brand-mark" viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="16" cy="16" r="14.3" stroke="currentColor" stroke-width="1.5"/><g stroke="currentColor" stroke-width="1.1" opacity=".65"><circle cx="11" cy="12" r="8"/><circle cx="21" cy="12" r="8"/><circle cx="16" cy="21" r="8"/></g></svg><span class="site-brand-copy"><span class="site-brand-title">AI Disk Benchmark</span><span class="site-brand-subtitle">Research-Level Mathematical Ability Test for Models</span></span></a><button class="site-menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation menu" data-open-label="Open navigation menu" data-close-label="Close navigation menu" hidden><svg class="menu-icon-open" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14"/></svg><svg class="menu-icon-close" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg><span>Menu</span></button><div class="site-menu-panel" id="site-menu"><nav class="site-navigation" aria-label="Main navigation"><a class="site-nav-link" href="index.html">Problems</a><a class="site-nav-link" href="guide.html">Guide</a><a class="site-nav-link" href="scoring.html" aria-current="page">Scoring</a><a class="site-nav-link" href="records.html">Records</a><a class="site-nav-link" href="about.html">About</a></nav><div class="site-header-actions"><a class="repository-link" href="https://github.com/pikaaa345/disk-covering-benchmark" aria-label="Open GitHub repository">GitHub<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13"/></svg></a><nav class="language-switch" aria-label="Language"><a href="scoring.html?lang=en" data-language="en" lang="en" aria-current="page">English</a><a href="scoring.zh.html?lang=zh" data-language="zh" lang="zh-CN">中文</a></nav></div></div></div></header>
+<main>
+  <script id="page-config" type="application/json">{"language":"en","referenceSha256":null}</script>
+  <p class="back"><a href="index.html">Unit Disk Covering Benchmark</a> · <a href="about.html">About</a></p>
+  <div class="prompt-heading"><h1>Scoring and timing</h1><div><button id="copy-prompt" class="copy">Copy text</button><span id="copy-status" class="status" role="status"></span></div></div>
+  <div id="prompt-markdown" class="markdown-body" data-article="true" data-format="markdown"><pre class="prompt-fallback"># Model scores and timing
+
+**What did the run establish?** No valid optimal covering earns 0. An optimal covering alone earns up to 500. Proving the minimal polynomial as well earns up to 1000. Untested problems have no score. Self-reported scores remain conditional until review. A matching fingerprint checks answer data only.
+
+## Timing
+
+Each complete week from the end of the first benchmark for this problem to the start of this run multiplies scoring speed by 0.97. Count full seven-day periods in UTC, including failed first tests. If the first finish time is uncertain, use the greatest supported number of whole weeks for one conservative score. Both November 19 runs for $n=15$ use three weeks.
+
+$T$ is active time in seconds to joint completion or to the first valid covering if only that stage was completed. If the latter time is unknown, use the full run budget. Progress updates cannot establish completion times. The standard limit for $n\le 30$ is 12 hours or a shorter agreed budget, inclusive. Count only stages completed by the deadline. Historical extended runs retain their stated budgets. For $n&gt;30$ use the agreed limit.
+
+## Calculation
+
+The stage is $g=0$ without an optimal covering proof, $g=1$ for that proof alone and $g=2$ for both results.
+
+For the hardware factor $H$, let $P$ be relative CPU performance and $M$ available memory in GiB. The factors $d$ and $s$ account for memory generation and drive type.
+
+$$
+H=\sqrt{P}\left(\frac{M}{32}\right)^{1/4} d\,s
+$$
+
+Compute $Q$ using scoring time $T$ in seconds, total task tokens $K$ and context window size $C$ in tokens.
+
+$$
+Q=\frac{T H}{21\,600}
+\left(\frac{K}{10^7}\right)^{1/4}
+\left(\frac{C}{256\,000}\right)^{1/10}
+$$
+
+Let $w$ be the number of full weeks since the first run ended. The final score is $S$.
+
+$$
+S=\mathrm{round}\!\left[250g\left(1+\frac{0.97^w}{0.97^w+Q}\right)\right]
+$$
+
+Round once at the end. For six hours, $H=1$, ten million tokens and a 256000-token window in week zero, both stages earn 750 and covering alone earns 375. After three complete weeks the same joint result earns 739.
+
+- Full processors use frozen relative PassMark CPU Mark values with AMD Ryzen 9 8945HX set to 1. DDR3, DDR4 and DDR5 factors are 0.94, 0.97 and 1. HDD and SSD factors are 0.99 and 1. Capacity is recorded only.
+- Count input plus output over the whole task. Cached and reasoning subsets count once. Tokenizers differ, so comparisons use native counts. Use exact context values when available. A historical label of 256K alone means 256000. Model and reasoning effort or mode identify a run. Mode has no extra penalty.
+- Specialized algorithms retain separate historical scores. Runs vary in starting material and evidence quality. There is no combined ranking.
+
+## Agent scoring
+
+In the downloaded package run `python -B tools/score.py --receipt receipt.json` or use `--batch-dir runs` with a receipt.json in each subdirectory. Use `--example` for a synthetic receipt and `--list-cpu` for the device table. Unknown processors, CPU quotas or missing baselines require review. Exit code 2 flags input or assumptions for review. Preserve original evidence.
+
+[Download kit](https://github.com/pikaaa345/disk-covering-benchmark/archive/refs/heads/main.zip) · [Scorer](score.py) · `diskcover-speed-20261214.2`</pre></div>
+  <pre id="test-prompt" hidden># Model scores and timing
+
+**What did the run establish?** No valid optimal covering earns 0. An optimal covering alone earns up to 500. Proving the minimal polynomial as well earns up to 1000. Untested problems have no score. Self-reported scores remain conditional until review. A matching fingerprint checks answer data only.
+
+## Timing
+
+Each complete week from the end of the first benchmark for this problem to the start of this run multiplies scoring speed by 0.97. Count full seven-day periods in UTC, including failed first tests. If the first finish time is uncertain, use the greatest supported number of whole weeks for one conservative score. Both November 19 runs for $n=15$ use three weeks.
+
+$T$ is active time in seconds to joint completion or to the first valid covering if only that stage was completed. If the latter time is unknown, use the full run budget. Progress updates cannot establish completion times. The standard limit for $n\le 30$ is 12 hours or a shorter agreed budget, inclusive. Count only stages completed by the deadline. Historical extended runs retain their stated budgets. For $n&gt;30$ use the agreed limit.
+
+## Calculation
+
+The stage is $g=0$ without an optimal covering proof, $g=1$ for that proof alone and $g=2$ for both results.
+
+For the hardware factor $H$, let $P$ be relative CPU performance and $M$ available memory in GiB. The factors $d$ and $s$ account for memory generation and drive type.
+
+$$
+H=\sqrt{P}\left(\frac{M}{32}\right)^{1/4} d\,s
+$$
+
+Compute $Q$ using scoring time $T$ in seconds, total task tokens $K$ and context window size $C$ in tokens.
+
+$$
+Q=\frac{T H}{21\,600}
+\left(\frac{K}{10^7}\right)^{1/4}
+\left(\frac{C}{256\,000}\right)^{1/10}
+$$
+
+Let $w$ be the number of full weeks since the first run ended. The final score is $S$.
+
+$$
+S=\mathrm{round}\!\left[250g\left(1+\frac{0.97^w}{0.97^w+Q}\right)\right]
+$$
+
+Round once at the end. For six hours, $H=1$, ten million tokens and a 256000-token window in week zero, both stages earn 750 and covering alone earns 375. After three complete weeks the same joint result earns 739.
+
+- Full processors use frozen relative PassMark CPU Mark values with AMD Ryzen 9 8945HX set to 1. DDR3, DDR4 and DDR5 factors are 0.94, 0.97 and 1. HDD and SSD factors are 0.99 and 1. Capacity is recorded only.
+- Count input plus output over the whole task. Cached and reasoning subsets count once. Tokenizers differ, so comparisons use native counts. Use exact context values when available. A historical label of 256K alone means 256000. Model and reasoning effort or mode identify a run. Mode has no extra penalty.
+- Specialized algorithms retain separate historical scores. Runs vary in starting material and evidence quality. There is no combined ranking.
+
+## Agent scoring
+
+In the downloaded package run `python -B tools/score.py --receipt receipt.json` or use `--batch-dir runs` with a receipt.json in each subdirectory. Use `--example` for a synthetic receipt and `--list-cpu` for the device table. Unknown processors, CPU quotas or missing baselines require review. Exit code 2 flags input or assumptions for review. Preserve original evidence.
+
+[Download kit](https://github.com/pikaaa345/disk-covering-benchmark/archive/refs/heads/main.zip) · [Scorer](score.py) · `diskcover-speed-20261214.2`</pre>
+  
+</main></body>
+</html>

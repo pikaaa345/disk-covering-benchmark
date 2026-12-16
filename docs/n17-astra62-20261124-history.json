@@ -1,0 +1,26 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 17,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n17-astra62-20261124",
+      "test_date_utc": "2026-11-24",
+      "score": 295,
+      "elapsed_seconds": 43200,
+      "status": "cover_only",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n17-astra62-20261124.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n17-astra62-20261124.html?lang=en",
+      "kind": "model",
+      "model_id": "gpt-6.2-astra",
+      "model": "gpt-6.2 astra/max",
+      "reasoning_effort": "max",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": "43200",
+      "weeks": 0,
+      "stage": "cover",
+      "evidence": "self_replay",
+      "time_basis": "budget_proxy"
+    }
+  ]
+}

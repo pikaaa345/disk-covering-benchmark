@@ -1,0 +1,28 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 37,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n37-test-3ec9dae7376db86544e8",
+      "test_date_utc": "2026-12-15",
+      "score": 655,
+      "elapsed_seconds": 23882.2,
+      "status": "reported_completion",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n37-test-3ec9dae7376db86544e8.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n37-test-3ec9dae7376db86544e8.html?lang=en",
+      "kind": "model",
+      "model_id": "gpt-6.3-astra",
+      "model": "gpt-6.3 astra/persistent",
+      "reasoning_effort": "persistent",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": "23882.200",
+      "weeks": 0,
+      "stage": "full",
+      "evidence": "self_replay",
+      "time_basis": "two_turn_verifier_return",
+      "token_basis": "estimated",
+      "score_basis": "conditional_estimate"
+    }
+  ]
+}

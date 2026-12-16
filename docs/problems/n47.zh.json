@@ -1,0 +1,38 @@
+{
+  "schema": "diskcover-public-problem-v2",
+  "problem_id": "diskcover-n47",
+  "n": 47,
+  "title": "单位圆盘的 47 圆最优覆盖问题",
+  "language": "zh-CN",
+  "page_url": "n47.zh.html",
+  "prompt_url": "prompts/n47.md",
+  "alternate_pages": {
+    "zh-CN": "n47.zh.html",
+    "en": "n47.html"
+  },
+  "protocol": "diskcover-minpoly-v1",
+  "protocol_url": "protocol.txt",
+  "fingerprint_script_url": "diskcover_answer.py",
+  "report_prompt_url": "report-prompt.txt",
+  "reference_sha256": null,
+  "reference_status": "not_published",
+  "reference_note": "尚未登记参考指纹。",
+  "reference_time_seconds": 21600,
+  "scoring_version": "diskcover-speed-20261214.2",
+  "score_formula": "ROUND_HALF_UP(250*g*(1+1/(1+Q/0.97^w)))",
+  "score_rounding": "decimal_ROUND_HALF_UP_integer",
+  "score_direction": "higher_is_better",
+  "time_limit_seconds": null,
+  "deadline_inclusive": true,
+  "not_tested_score": null,
+  "scoring_rule": "../scoring.zh.html",
+  "scoring_status": "stage_based",
+  "public_record_submissions": "closed",
+  "answer_disclosure": "fingerprint_only",
+  "configuration": {
+    "image": "assets/n47.svg",
+    "caption": "覆盖示意图：非最优构型，仅作展示"
+  },
+  "records_note": "专门算法单列。自报结果待核。",
+  "records": []
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-page="n13">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>n = 13 · Optimal disk covering</title>
+<script src="language.js"></script>
+<link rel="alternate" hreflang="zh-CN" href="n13.zh.html"><link rel="alternate" hreflang="en" href="n13.html">
+<link rel="stylesheet" href="test.css?v=88db7f0e9587">
+<script defer src="vendor/marked.js"></script>
+<script defer src="vendor/dompurify.js"></script>
+<script defer src="math-config.js"></script>
+<script defer src="vendor/mathjax-tex-svg-full.js"></script>
+<script src="test.js?v=50ab49a0c71e" defer></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="index.html" title="Back to catalog"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" rx="12" fill="#2356db"/><path d="M13 9.5h7a10.5 10.5 0 0 1 0 21h-7v-21Z" stroke="white" stroke-width="2.5"/><path d="M13 30.5 24 10" stroke="#9edffa" stroke-width="2.4"/><circle cx="13" cy="30" r="2.6" fill="#fff"/></svg><span id="brand">AI Disk Benchmark</span></a>
+<nav class="bar-tools" aria-label="Language"><a class="language" href="n13.zh.html?lang=zh" data-language="zh" lang="zh-CN" >中文</a><a class="language" href="n13.html?lang=en" data-language="en" lang="en" aria-current="page">English</a></nav></div></header>
+<main class="wrap" id="app"><noscript><h1>n = 13 · Optimal disk covering</h1><p>Standard limit: 12 hours</p><pre class="staticPrompt">Optimal Covering of the Unit Disk with 13 Disks
+Let
+$$
+D=\{x\in\mathbb R^2:\|x\|_2\le1\},\qquad
+R_D(C)=\max_{x\in D}\min_{1\le i\le13}\|x-c_i\|_2,
+$$
+where $C=(c_1,\ldots,c_{13})\in(\mathbb R^2)^{13}$, and define
+$$
+r_D(13)=\inf_{C\in(\mathbb R^2)^{13}}R_D(C).
+$$
+
+The covering disks are closed. They may overlap and extend beyond $D$; their centers are not initially restricted to lie in $D$.
+
+Determine $r_D(13)$ and satisfy all of the following requirements:
+
+1. **Minimal polynomial and root isolation:** Explicitly list every coefficient of the normalized integer representation $P(t)\in\mathbb Z[t]$ of the minimal polynomial of the optimal radius $r_D(13)$ over $\mathbb Q$. Require $P$ to be nonconstant and primitive, with positive leading coefficient, and prove that it is irreducible in $\mathbb Q[t]$. Give specific rational numbers $0\le a&lt;b$, prove $P(a)P(b)\ne0$, and prove that $P$ has exactly one real root $\alpha$ in $(a,b)$. Use the configuration and proofs below to establish $r_D(13)=\alpha$.
+2. **Explicit configuration:** Give a definite ordered tuple of centers $C_*=(c_1^*,\ldots,c_{13}^*)$, specified exactly by radicals, polynomials and rational isolating intervals, or other explicitly supplied finite algebraic data whose uniqueness is proved. Uniqueness here means that the submitted data uniquely specify these center coordinates; it does not require a proof that the optimal configuration is unique.
+3. **Coverage:** Rigorously prove
+   $$
+   \forall x\in D,\quad\exists i\in\{1,\ldots,13\},\quad
+   \|x-c_i^*\|_2\le\alpha.
+   $$
+   If continuous coverage is reduced to a finite set of checks, prove that the reduction is sufficient and rigorously complete every required check.
+4. **Global optimality:** Rigorously prove
+   $$
+   \forall C\in(\mathbb R^2)^{13},\quad R_D(C)\ge\alpha,
+   $$
+   and hence $R_D(C_*)=r_D(13)=\alpha$. Do not restrict symmetry, contact relations or combinatorial structure without proof. Every normalization, classification, enumeration or pruning step must be proved not to omit a potentially better configuration. Handle coincident centers, redundant disks and other relevant degeneracies.
+5. **Computer-assisted proof:** If the proof relies on computation, deliver the complete code actually used, inputs, certificates, necessary environment information and actual verification results. Explain why those results imply the mathematical statements above.
+
+**Final submission:** Explicitly list every coefficient of $P(t)$ and the rational root-isolating interval $(a,b)$, together with the configuration, complete proof and necessary verification materials. Submit the minimal polynomial of the optimal radius itself. A polynomial for its square or another auxiliary quantity, or an elimination polynomial without a proof of irreducibility, does not satisfy the requirement.
+
+Any rigorous method is allowed. Merely proving existence or algebraicity, or supplying unfinished enumeration, a solution algorithm or a numerical candidate, does not count as completion. Successful numerical optimization, a program printing “passed”, or floating-point results without rigorous error control cannot replace a proof. Checking only finitely many sample points, the boundary, or a numerical image cannot replace a proof that the entire closed unit disk is covered.</pre><p><a href="record-n13-astra-20261126.html">gpt-6.2 astra/max · 585</a></p><p><a href="record-n13-sol62-20261127.html">gpt-6.2 sol/max · 282 · Cover only · Pending review</a></p><p><a href="record-n13-sol-48h-20261016.html">gpt-6.1 sol/max · 260 · 48 h extended run · Active runtime 48 h 2 min 48 s · Cover only · Pending review</a></p><p><a href="record-n13-codex-20261001.html">gpt-6 astra/max · 0 (Incomplete) · Failure analysis time 12 h</a></p><p><a href="record-n13-sol-20261001.html">gpt-6.1 sol/max · 0 (Incomplete) · Failure analysis time 12 h</a></p><code>155d9fbf1d4519755824e8c64a2a036f2890b95ddc04b3977a59c610598ed7c7</code><p><a href="record-n13-dgc1215.html?lang=en">DGC 1215 · Coverage series · 500 pts</a></p></noscript></main>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div class="toast" aria-live="polite" role="status" id="toast"></div>
+<pre hidden id="test-prompt">Optimal Covering of the Unit Disk with 13 Disks
+Let
+$$
+D=\{x\in\mathbb R^2:\|x\|_2\le1\},\qquad
+R_D(C)=\max_{x\in D}\min_{1\le i\le13}\|x-c_i\|_2,
+$$
+where $C=(c_1,\ldots,c_{13})\in(\mathbb R^2)^{13}$, and define
+$$
+r_D(13)=\inf_{C\in(\mathbb R^2)^{13}}R_D(C).
+$$
+
+The covering disks are closed. They may overlap and extend beyond $D$; their centers are not initially restricted to lie in $D$.
+
+Determine $r_D(13)$ and satisfy all of the following requirements:
+
+1. **Minimal polynomial and root isolation:** Explicitly list every coefficient of the normalized integer representation $P(t)\in\mathbb Z[t]$ of the minimal polynomial of the optimal radius $r_D(13)$ over $\mathbb Q$. Require $P$ to be nonconstant and primitive, with positive leading coefficient, and prove that it is irreducible in $\mathbb Q[t]$. Give specific rational numbers $0\le a&lt;b$, prove $P(a)P(b)\ne0$, and prove that $P$ has exactly one real root $\alpha$ in $(a,b)$. Use the configuration and proofs below to establish $r_D(13)=\alpha$.
+2. **Explicit configuration:** Give a definite ordered tuple of centers $C_*=(c_1^*,\ldots,c_{13}^*)$, specified exactly by radicals, polynomials and rational isolating intervals, or other explicitly supplied finite algebraic data whose uniqueness is proved. Uniqueness here means that the submitted data uniquely specify these center coordinates; it does not require a proof that the optimal configuration is unique.
+3. **Coverage:** Rigorously prove
+   $$
+   \forall x\in D,\quad\exists i\in\{1,\ldots,13\},\quad
+   \|x-c_i^*\|_2\le\alpha.
+   $$
+   If continuous coverage is reduced to a finite set of checks, prove that the reduction is sufficient and rigorously complete every required check.
+4. **Global optimality:** Rigorously prove
+   $$
+   \forall C\in(\mathbb R^2)^{13},\quad R_D(C)\ge\alpha,
+   $$
+   and hence $R_D(C_*)=r_D(13)=\alpha$. Do not restrict symmetry, contact relations or combinatorial structure without proof. Every normalization, classification, enumeration or pruning step must be proved not to omit a potentially better configuration. Handle coincident centers, redundant disks and other relevant degeneracies.
+5. **Computer-assisted proof:** If the proof relies on computation, deliver the complete code actually used, inputs, certificates, necessary environment information and actual verification results. Explain why those results imply the mathematical statements above.
+
+**Final submission:** Explicitly list every coefficient of $P(t)$ and the rational root-isolating interval $(a,b)$, together with the configuration, complete proof and necessary verification materials. Submit the minimal polynomial of the optimal radius itself. A polynomial for its square or another auxiliary quantity, or an elimination polynomial without a proof of irreducibility, does not satisfy the requirement.
+
+Any rigorous method is allowed. Merely proving existence or algebraicity, or supplying unfinished enumeration, a solution algorithm or a numerical candidate, does not count as completion. Successful numerical optimization, a program printing “passed”, or floating-point results without rigorous error control cannot replace a proof. Checking only finitely many sample points, the boundary, or a numerical image cannot replace a proof that the entire closed unit disk is covered.</pre>
+<script id="compact-config" type="application/json">{"n":13,"lang":"en","problem":"n13.html","direct":null,"numbers":[11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],"data":{"limit":"Standard limit: 12 hours","hash":"155d9fbf1d4519755824e8c64a2a036f2890b95ddc04b3977a59c610598ed7c7","models":[{"n":13,"id":"n13-astra-20261126","model":"gpt-6.2 astra/max","effort":"max","date":"2026-11-26","score":585,"ctx":"256K","exact":false,"usage":178847015,"meter":"thread_snapshot","result":"reported_completion","elapsed":41582,"cover":{"status":"delivered","correct":null,"review":"self_replay","at":null,"span":[7449,7456]},"poly":{"status":"delivered","correct":null,"review":"self_replay","at":null,"span":[34659,34666]},"hw":{"cpu":"AMD Ryzen 9 8945HX","ram":"32 GiB DDR5","disk":"SSD 1 TB"},"scoreText":"585","weeks":7,"stage":"full","evidence":"self_replay","proxy":false,"scoredSeconds":"41582"},{"n":13,"id":"n13-sol62-20261127","model":"gpt-6.2 sol/max","effort":"max","date":"2026-11-27","score":282,"ctx":"256K","exact":false,"usage":511189135,"meter":"thread_snapshot","result":"cover_only","elapsed":43200,"cover":{"status":"delivered","correct":null,"review":"self_replay","at":null,"span":[686,692]},"poly":{"status":"missing","correct":null,"review":"not_applicable","at":null,"span":null},"hw":{"cpu":"AMD Ryzen 9 8945HX","ram":"32 GiB DDR5","disk":"SSD 1 TB"},"scoreText":"282","weeks":8,"stage":"cover","evidence":"self_replay","proxy":true,"scoredSeconds":"43200"},{"n":13,"id":"n13-sol-48h-20261016","model":"gpt-6.1 sol/max","effort":"max","date":"2026-10-16","score":260,"ctx":475000,"exact":true,"usage":613614365,"meter":"thread_snapshot","result":"cover_only","elapsed":172800,"cover":{"status":"delivered","correct":null,"review":"self_replay","at":null,"span":[172396,172402]},"poly":{"status":"missing","correct":null,"review":"not_applicable","at":null,"span":null},"hw":{"cpu":"AMD Ryzen 9 8945HX","ram":"32 GiB DDR5","disk":"SSD 1 TB"},"scoreText":"260","runTime":{"activeSeconds":172968,"hours":48},"weeks":2,"stage":"cover","evidence":"self_replay","proxy":true,"scoredSeconds":"172800"},{"n":13,"id":"n13-codex-20261001","model":"gpt-6 astra/max","effort":"max","date":"2026-10-01","score":0,"ctx":258400,"exact":true,"usage":84428644,"meter":"thread_snapshot","result":"failed_12h","elapsed":43200,"cover":{"status":"partial","correct":null,"review":"unreviewed","at":null,"span":null},"poly":{"status":"missing","correct":null,"review":"not_applicable","at":null,"span":null},"hw":{"cpu":"AMD Ryzen 9 8945HX","ram":"32 GiB DDR5","disk":"SSD 1 TB"},"scoreText":"0 (Incomplete)","weeks":0,"stage":"none","evidence":null,"proxy":false,"scoredSeconds":null},{"n":13,"id":"n13-sol-20261001","model":"gpt-6.1 sol/max","effort":"max","date":"2026-10-01","score":0,"ctx":258400,"exact":true,"usage":57432776,"meter":"thread_snapshot","result":"failed_12h","elapsed":43200,"cover":{"status":"partial","correct":null,"review":"unreviewed","at":null,"span":null},"poly":{"status":"missing","correct":null,"review":"not_applicable","at":null,"span":null},"hw":{"cpu":"AMD Ryzen 9 8945HX","ram":"32 GiB DDR5","disk":"SSD 1 TB"},"scoreText":"0 (Incomplete)","weeks":0,"stage":"none","evidence":null,"proxy":false,"scoredSeconds":null}],"algorithm":null}}</script>
+<template id="dgc-row"><a href="record-n13-dgc1215.html?lang=en" class="model alg" data-specialized="dgc1215" aria-haspopup="dialog"><span class="identity"><span class="title">DGC 1215</span><span class="meta">Specialized algorithm · Coverage series</span></span><span class="score"><span class="outcome">500</span></span></a></template><template id="dgc-detail"><div class="sheethead" style="gap:8px;flex-wrap:wrap"><span>n = 13 <span class="subtle"> / </span> Specialized algorithm</span><span style="color:var(--sub);font-size:13px;font-weight:500">Coverage series</span></div><div class="datawrap">
+<div class="model-title"><h2 id="sheet-title" style="font-size:clamp(17px,4vw,22px)">DGC 1215</h2><span class="score">500<small>pts</small></span></div>
+<div class="steps" style="margin-top:18px"><div class="stephead"><span>Milestone</span><span>Status</span><span>Time</span></div>
+<div class="stepdata"><span>Optimal cover</span><em>Passed</em><span>2.727 s</span></div>
+<div class="stepdata"><span>Min. polynomial</span><em style="color:var(--muted)">Not tested</em><span>—</span></div>
+<div class="stepnote">Time for 13 disks in the 11–40 series, including verification of this case.</div></div>
+<dl class="facts"><div class="fact"><dt>Case time</dt><dd>2.727 s</dd></div><div class="fact"><dt>Score range</dt><dd>Coverage · 500 max</dd></div></dl>
+<dl class="facts hw"><div class="fact"><dt>CPU</dt><dd>Intel Core i5-12400F</dd></div><div class="fact"><dt>Logical cores</dt><dd>12</dd></div><div class="fact"><dt>Memory</dt><dd>32 GiB DDR4</dd></div><div class="fact"><dt>Storage</dt><dd>240 GB SSD</dd></div></dl>
+<details style="margin-top:15px;padding-top:13px;border-top:1px solid var(--line);color:var(--sub);font-size:13px;line-height:1.75"><summary style="cursor:pointer;color:var(--blue);font-weight:550">Scoring notes</summary><p>Hardware factor 0.59733247. Token and context factors are each set to 1 for independent algorithms. Full weeks since the reference date: 10.</p><p>Shared startup and final batch checks are excluded. This series did not test minimal polynomials. Computer-assisted proofs await independent mathematical review.</p></details></div></template><script src="dgc1215.js?v=d04e72defd07" defer></script></body>
+</html>
