@@ -1,0 +1,26 @@
+{
+  "schema": "diskcover-public-run-summaries-v1",
+  "n": 30,
+  "records_comparable": false,
+  "records": [
+    {
+      "record_id": "n30-test-4ac648cf8e19b6340e7d",
+      "test_date_utc": "2026-12-24",
+      "score": 0,
+      "elapsed_seconds": 43200,
+      "status": "failed_12h",
+      "report_url": "https://pikaaa345.github.io/disk-covering-benchmark/record-n30-test-4ac648cf8e19b6340e7d.zh.html?lang=zh",
+      "report_url_en": "https://pikaaa345.github.io/disk-covering-benchmark/record-n30-test-4ac648cf8e19b6340e7d.html?lang=en",
+      "kind": "model",
+      "model_id": "gemini-4-neon",
+      "model": "gemini-4-neon/xhigh",
+      "reasoning_effort": "xhigh",
+      "scoring_version": "diskcover-speed-20261214.2",
+      "scored_seconds": null,
+      "weeks": 5,
+      "stage": "none",
+      "evidence": null,
+      "time_basis": "failure_analysis"
+    }
+  ]
+}

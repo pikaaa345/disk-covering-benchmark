@@ -1,0 +1,365 @@
+{
+  "schema": "diskcover-public-catalog-v1",
+  "title": "单位圆盘覆盖测试",
+  "language": "zh-CN",
+  "alternate_catalogs": {
+    "zh-CN": "catalog.zh.json",
+    "en": "catalog.json"
+  },
+  "public_record_submissions": "closed",
+  "fingerprint_script_url": "diskcover_answer.py",
+  "protocol_url": "protocol.txt",
+  "report_prompt_url": "report-prompt.txt",
+  "pagination": {
+    "page_size": 12,
+    "page_count": 4,
+    "pages": [
+      {
+        "number": 1,
+        "page_url": "index.zh.html",
+        "n": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "number": 2,
+        "page_url": "index-page-2.zh.html",
+        "n": [
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      },
+      {
+        "number": 3,
+        "page_url": "index-page-3.zh.html",
+        "n": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ]
+      },
+      {
+        "number": 4,
+        "page_url": "index-page-4.zh.html",
+        "n": [
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    ]
+  },
+  "problems": [
+    {
+      "n": 11,
+      "page_url": "n11.zh.html",
+      "problem_json_url": "problems/n11.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 12,
+      "page_url": "n12.zh.html",
+      "problem_json_url": "problems/n12.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 13,
+      "page_url": "n13.zh.html",
+      "problem_json_url": "problems/n13.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "source_review_pending"
+    },
+    {
+      "n": 14,
+      "page_url": "n14.zh.html",
+      "problem_json_url": "problems/n14.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 15,
+      "page_url": "n15.zh.html",
+      "problem_json_url": "problems/n15.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 16,
+      "page_url": "n16.zh.html",
+      "problem_json_url": "problems/n16.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 17,
+      "page_url": "n17.zh.html",
+      "problem_json_url": "problems/n17.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 18,
+      "page_url": "n18.zh.html",
+      "problem_json_url": "problems/n18.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 19,
+      "page_url": "n19.zh.html",
+      "problem_json_url": "problems/n19.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 20,
+      "page_url": "n20.zh.html",
+      "problem_json_url": "problems/n20.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 21,
+      "page_url": "n21.zh.html",
+      "problem_json_url": "problems/n21.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 22,
+      "page_url": "n22.zh.html",
+      "problem_json_url": "problems/n22.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 23,
+      "page_url": "n23.zh.html",
+      "problem_json_url": "problems/n23.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 24,
+      "page_url": "n24.zh.html",
+      "problem_json_url": "problems/n24.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 25,
+      "page_url": "n25.zh.html",
+      "problem_json_url": "problems/n25.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 26,
+      "page_url": "n26.zh.html",
+      "problem_json_url": "problems/n26.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "source_review_pending"
+    },
+    {
+      "n": 27,
+      "page_url": "n27.zh.html",
+      "problem_json_url": "problems/n27.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 28,
+      "page_url": "n28.zh.html",
+      "problem_json_url": "problems/n28.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 29,
+      "page_url": "n29.zh.html",
+      "problem_json_url": "problems/n29.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 30,
+      "page_url": "n30.zh.html",
+      "problem_json_url": "problems/n30.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 31,
+      "page_url": "n31.zh.html",
+      "problem_json_url": "problems/n31.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 32,
+      "page_url": "n32.zh.html",
+      "problem_json_url": "problems/n32.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 33,
+      "page_url": "n33.zh.html",
+      "problem_json_url": "problems/n33.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 34,
+      "page_url": "n34.zh.html",
+      "problem_json_url": "problems/n34.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 35,
+      "page_url": "n35.zh.html",
+      "problem_json_url": "problems/n35.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 36,
+      "page_url": "n36.zh.html",
+      "problem_json_url": "problems/n36.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 37,
+      "page_url": "n37.zh.html",
+      "problem_json_url": "problems/n37.zh.json",
+      "reference_hash_available": true,
+      "reference_status": "published"
+    },
+    {
+      "n": 38,
+      "page_url": "n38.zh.html",
+      "problem_json_url": "problems/n38.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 39,
+      "page_url": "n39.zh.html",
+      "problem_json_url": "problems/n39.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 40,
+      "page_url": "n40.zh.html",
+      "problem_json_url": "problems/n40.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 41,
+      "page_url": "n41.zh.html",
+      "problem_json_url": "problems/n41.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 42,
+      "page_url": "n42.zh.html",
+      "problem_json_url": "problems/n42.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 43,
+      "page_url": "n43.zh.html",
+      "problem_json_url": "problems/n43.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 44,
+      "page_url": "n44.zh.html",
+      "problem_json_url": "problems/n44.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 45,
+      "page_url": "n45.zh.html",
+      "problem_json_url": "problems/n45.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 46,
+      "page_url": "n46.zh.html",
+      "problem_json_url": "problems/n46.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 47,
+      "page_url": "n47.zh.html",
+      "problem_json_url": "problems/n47.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 48,
+      "page_url": "n48.zh.html",
+      "problem_json_url": "problems/n48.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 49,
+      "page_url": "n49.zh.html",
+      "problem_json_url": "problems/n49.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    },
+    {
+      "n": 50,
+      "page_url": "n50.zh.html",
+      "problem_json_url": "problems/n50.zh.json",
+      "reference_hash_available": false,
+      "reference_status": "not_published"
+    }
+  ]
+}
